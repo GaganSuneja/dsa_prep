@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 2 days | 170 | 1 Rusty | 6 |
+| 2 days | 400 | 1 Rusty | 9 |
 
 ## Solved
 
@@ -16,5 +16,8 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 17 Dec | LC 238 Product Except Self | Medium | Prefix/suffix | saw-soln | [link](week-01-arrays-hashing/0238-product-of-array-except-self.py) |
 | 17 Dec | LC 560 Subarray Sum Equals K | Medium | Prefix sum + hash map | saw-soln | [link](week-01-arrays-hashing/0560-subarray-sum-equals-k.py) |
 | 17 Dec | LC 128 Longest Consecutive | Medium | Set, expand from heads | intuition | [link](week-01-arrays-hashing/0128-longest-consecutive-sequence.py) |
+| 22 Dec | LC 121 Buy/Sell Stock | Easy | Track min, update max profit | 5m | [link](week-01-arrays-hashing/0121-best-time-to-buy-and-sell-stock.py) |
+| 22 Dec | LC 525 Contiguous Array | Medium | Prefix sum: 0→-1, hash first occ | 25m | [link](week-01-arrays-hashing/0525-contiguous-array.py) |
+| 22 Dec | LC 974 Subarray Sums Div K | Medium | Prefix sum mod K, remainder pairs | 20m | [link](week-01-arrays-hashing/0974-subarray-sums-divisible-by-k.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
