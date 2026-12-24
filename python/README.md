@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 2 days | 400 | 1 Rusty | 9 |
+| 2 days | 425 | 1 Rusty | 11 |
 
 ## Solved
 
@@ -19,5 +19,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 22 Dec | LC 121 Buy/Sell Stock | Easy | Track min, update max profit | 5m | [link](week-01-arrays-hashing/0121-best-time-to-buy-and-sell-stock.py) |
 | 22 Dec | LC 525 Contiguous Array | Medium | Prefix sum: 0→-1, hash first occ | 25m | [link](week-01-arrays-hashing/0525-contiguous-array.py) |
 | 22 Dec | LC 974 Subarray Sums Div K | Medium | Prefix sum mod K, remainder pairs | 20m | [link](week-01-arrays-hashing/0974-subarray-sums-divisible-by-k.py) |
+| 23 Dec | LC 53 Maximum Subarray | Medium | Kadane's algorithm | saw-soln | [link](week-01-arrays-hashing/0053-maximum-subarray.py) |
+| 23 Dec | LC 88 Merge Sorted Array | Easy | Three pointers from end | 10m | [link](week-01-arrays-hashing/0088-merge-sorted-array.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
