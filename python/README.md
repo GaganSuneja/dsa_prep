@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 0 days | 460 | 1 Rusty | 13 |
+| 0 days | 510 | 1 Rusty | 14 |
 
 ## Solved
 
@@ -23,5 +23,6 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 23 Dec | LC 88 Merge Sorted Array | Easy | Three pointers from end | 10m | [link](week-01-arrays-hashing/0088-merge-sorted-array.py) |
 | 24 Dec | Custom: Peak Revenue Windows | Medium | Sliding window sum | 5m | [link](week-01-arrays-hashing/custom-01-peak-revenue-windows.py) |
 | 26 Dec | LC 15 3Sum | Medium | Sort + two pointers + dedup | saw-soln | [link](week-02-two-pointers-sliding-window/0015-3sum.py) |
+| 26 Dec | Custom: Balanced Delivery Route | Medium | Monotonic deque sliding window | saw-soln | [link](week-02-two-pointers-sliding-window/custom-02-balanced-delivery-route.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
