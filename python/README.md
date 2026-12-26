@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 2 days | 425 | 1 Rusty | 11 |
+| 0 days | 460 | 1 Rusty | 13 |
 
 ## Solved
 
@@ -21,5 +21,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 22 Dec | LC 974 Subarray Sums Div K | Medium | Prefix sum mod K, remainder pairs | 20m | [link](week-01-arrays-hashing/0974-subarray-sums-divisible-by-k.py) |
 | 23 Dec | LC 53 Maximum Subarray | Medium | Kadane's algorithm | saw-soln | [link](week-01-arrays-hashing/0053-maximum-subarray.py) |
 | 23 Dec | LC 88 Merge Sorted Array | Easy | Three pointers from end | 10m | [link](week-01-arrays-hashing/0088-merge-sorted-array.py) |
+| 24 Dec | Custom: Peak Revenue Windows | Medium | Sliding window sum | 5m | [link](week-01-arrays-hashing/custom-01-peak-revenue-windows.py) |
+| 26 Dec | LC 15 3Sum | Medium | Sort + two pointers + dedup | saw-soln | [link](week-02-two-pointers-sliding-window/0015-3sum.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
