@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 0 days | 510 | 1 Rusty | 14 |
+| 0 days | 585 | 1 Rusty | 16 |
 
 ## Solved
 
@@ -24,5 +24,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 24 Dec | Custom: Peak Revenue Windows | Medium | Sliding window sum | 5m | [link](week-01-arrays-hashing/custom-01-peak-revenue-windows.py) |
 | 26 Dec | LC 15 3Sum | Medium | Sort + two pointers + dedup | saw-soln | [link](week-02-two-pointers-sliding-window/0015-3sum.py) |
 | 26 Dec | Custom: Balanced Delivery Route | Medium | Monotonic deque sliding window | saw-soln | [link](week-02-two-pointers-sliding-window/custom-02-balanced-delivery-route.py) |
+| 26 Dec | AtCoder ABC098D XOR Sum 2 | Medium | Two pointers, XOR <= SUM | saw-soln | [link](week-02-two-pointers-sliding-window/atcoder-abc098d-xor-sum-2.py) |
+| 28 Dec | LC 42 Trapping Rain Water | Hard | Prefix/suffix max arrays | saw-soln | [link](week-02-two-pointers-sliding-window/0042-trapping-rain-water.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
