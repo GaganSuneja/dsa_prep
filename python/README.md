@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 0 days | 585 | 1 Rusty | 16 |
+| 0 days | 720 | 1 Rusty | 20 |
 
 ## Solved
 
@@ -26,5 +26,10 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 26 Dec | Custom: Balanced Delivery Route | Medium | Monotonic deque sliding window | saw-soln | [link](week-02-two-pointers-sliding-window/custom-02-balanced-delivery-route.py) |
 | 26 Dec | AtCoder ABC098D XOR Sum 2 | Medium | Two pointers, XOR <= SUM | saw-soln | [link](week-02-two-pointers-sliding-window/atcoder-abc098d-xor-sum-2.py) |
 | 28 Dec | LC 42 Trapping Rain Water | Hard | Prefix/suffix max arrays | saw-soln | [link](week-02-two-pointers-sliding-window/0042-trapping-rain-water.py) |
+| 28 Dec | LC 167 Two Sum II | Easy | Two pointers sorted | 5m | [link](week-02-two-pointers-sliding-window/0167-two-sum-ii.py) |
+| 28 Dec | LC 11 Container With Most Water | Medium | Two pointers inward, greedy | hint, 3m | [link](week-02-two-pointers-sliding-window/0011-container-with-most-water.py) |
+| 28 Dec | LC 2962 Count Subarrays Max >= K | Medium | Sliding window + count left | saw-soln, 10m | [link](week-02-two-pointers-sliding-window/2962-count-subarrays-max-at-least-k.py) |
+| 28 Dec | LC 15 3Sum (redo) | Medium | Sort + two pointers + dedup | redo-with-bugs, 40m | [link](week-02-two-pointers-sliding-window/0015-3sum.py) |
+| 28 Dec | LC 209 Min Size Subarray Sum | Medium | Sliding window, shrink while valid | yes, 8m | [link](week-02-two-pointers-sliding-window/0209-minimum-size-subarray-sum.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
