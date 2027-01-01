@@ -4,7 +4,7 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 
 | Streak | Total XP | Level | Solved |
 |---|---|---|---|
-| 0 days | 720 | 1 Rusty | 20 |
+| 2 days | 865 | 2 Warmed Up | 32 |
 
 ## Solved
 
@@ -31,5 +31,12 @@ Daily practice toward AI Engineer (SDE-2) interviews in India. Day 1 = 17 Dec 20
 | 28 Dec | LC 2962 Count Subarrays Max >= K | Medium | Sliding window + count left | saw-soln, 10m | [link](week-02-two-pointers-sliding-window/2962-count-subarrays-max-at-least-k.py) |
 | 28 Dec | LC 15 3Sum (redo) | Medium | Sort + two pointers + dedup | redo-with-bugs, 40m | [link](week-02-two-pointers-sliding-window/0015-3sum.py) |
 | 28 Dec | LC 209 Min Size Subarray Sum | Medium | Sliding window, shrink while valid | yes, 8m | [link](week-02-two-pointers-sliding-window/0209-minimum-size-subarray-sum.py) |
+| 30 Dec | LC 3 Longest Substring No Repeat | Medium | Sliding window + hash set | hint, 15m | [link](week-02-two-pointers-sliding-window/0003-longest-substring-without-repeating-characters.py) |
+| 30 Dec | LC 76 Min Window Substring | Hard | Sliding window + have/need freq | saw-soln, 40m | [link](week-02-two-pointers-sliding-window/0076-minimum-window-substring.py) |
+| 31 Dec | LC 2958 At Most K Freq (redo) | Medium | Sliding window + freq cap | saw-soln | [link](week-02-two-pointers-sliding-window/2958-length-longest-subarray-at-most-k-freq.py) |
+| 31 Dec | LC 42 Trapping Rain Water (redo) | Hard | Two pointers, O(1) space | hint, 1st submit | [link](week-02-two-pointers-sliding-window/0042-trapping-rain-water-two-pointer-redo.py) |
+| 31 Dec | LC 424 Longest Repeating Char | Medium | Sliding window + max freq | yes | [link](week-02-two-pointers-sliding-window/0424-longest-repeating-character-replacement.py) |
+| 31 Dec | LC 680 Valid Palindrome II | Easy | Two pointers + skip check | saw-soln | [link](week-02-two-pointers-sliding-window/0680-valid-palindrome-ii.py) |
+| 1 Jan | LC 438 Find All Anagrams | Medium | Sliding window + have/need freq | saw-soln | [link](week-02-two-pointers-sliding-window/0438-find-all-anagrams-in-a-string.py) |
 
 Each solution file starts with the problem link, the pattern, time and space complexity, and how long it took.
